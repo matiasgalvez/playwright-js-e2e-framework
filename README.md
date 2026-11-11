@@ -1,5 +1,7 @@
 # Playwright JavaScript E2E Framework
 
+[![Playwright E2E Tests](https://github.com/matiasgalvez/playwright-js-e2e-framework/actions/workflows/playwright.yml/badge.svg)](https://github.com/matiasgalvez/playwright-js-e2e-framework/actions/workflows/playwright.yml)
+
 A professional Playwright E2E automation framework using JavaScript, Page Object Model, environment configuration, reporting, smoke/regression tagging and GitHub Actions CI/CD integration.
 
 The framework uses [SauceDemo](https://www.saucedemo.com) as a public demo e-commerce application because it supports common QA flows such as login, inventory, cart and checkout without requiring private credentials.
